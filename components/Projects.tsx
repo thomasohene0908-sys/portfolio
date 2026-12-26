@@ -52,32 +52,7 @@ export function Projects() {
           </div>
         </div>
       </a>
-
-      <div>
-        <span className="text-xs uppercase tracking-[0.2em] text-white/70">
-          Also shipped
-        </span>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          <a
-            href="https://sandramills01.bolt.host/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-2xl border border-white/10 bg-black/40 backdrop-blur-md p-4 transition-colors hover:border-accent hover:text-accent"
-          >
-            <div className="text-sm font-medium text-white">sandramills01 -&gt;</div>
-            <div className="mt-1 text-xs text-white/60">Site for a customer service and business trainer working with healthcare providers</div>
-          </a>
-          <a
-            href="https://ralachips.lovable.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-2xl border border-white/10 bg-black/40 backdrop-blur-md p-4 transition-colors hover:border-accent hover:text-accent"
-          >
-            <div className="text-sm font-medium text-white">Rala Chips -&gt;</div>
-            <div className="mt-1 text-xs text-white/60">E-commerce site for a real plantain chips brand based in Koforidua, Ghana</div>
-          </a>
-        </div>
-      </div>
+
     </section>
   );
 }
