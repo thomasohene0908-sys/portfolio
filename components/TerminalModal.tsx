@@ -23,7 +23,7 @@ export function TerminalModal() {
     } else if (cmd === "about") {
       response = "Tommie - Full-Stack Developer & UI/UX Specialist crafting high-end web builds.";
     } else if (cmd === "contact") {
-      response = "WhatsApp / Email available directly via the estimator below.";
+      response = "WhatsApp and Email are in the Contact section.";
     } else if (cmd === "clear") {
       setLogs([]);
       setInput("");

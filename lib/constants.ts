@@ -9,5 +9,6 @@ export const SITE = {
 export const NAV_LINKS = [
   { label: "Work", href: "#work" },
   { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];

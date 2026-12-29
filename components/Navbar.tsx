@@ -2,8 +2,6 @@
 
 import { NAV_LINKS } from "@/lib/constants";
 import { useEffect, useState } from "react";
-import { Volume2, VolumeX } from "lucide-react";
-import { useUIAudio } from "./AudioProvider";
 
 function useAccraTime() {
   const [time, setTime] = useState("");
@@ -27,22 +25,19 @@ function useAccraTime() {
 
 export function Navbar() {
   const time = useAccraTime();
-  const { isMuted, toggleMute, playClick, playHover } = useUIAudio();
 
   return (
     <header className="fixed left-0 top-0 z-40 w-full border-b border-white/10 bg-white/10 backdrop-blur-md dark:border-white/10 dark:bg-black/25">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="#top" onMouseEnter={playHover} className="text-lg font-semibold tracking-tight text-text">
+      <nav className="mx-auto flex max-w-6xl flex-wrap gap-y-2 items-center justify-between px-6 py-4">
+        <a href="#top" className="text-lg font-semibold tracking-tight text-text">
           Tommie<span className="text-accent">.</span>
         </a>
 
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="order-last flex w-full items-center justify-center gap-6 md:order-none md:w-auto md:gap-8">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
               <a
                 href={link.href}
-                onMouseEnter={playHover}
-                onClick={playClick}
                 className="text-sm text-muted transition-colors hover:text-text"
               >
                 {link.label}
@@ -60,18 +55,8 @@ export function Navbar() {
             Available for New Projects GMT {time}
           </div>
 
-          <button
-            onClick={toggleMute}
-            aria-label={isMuted ? "Enable UI sounds" : "Mute UI sounds"}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/70 transition-colors hover:text-accent"
-          >
-            {isMuted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
-          </button>
-
           <a
             href="#contact"
-            onMouseEnter={playHover}
-            onClick={playClick}
             className="rounded-full bg-accent px-5 py-2 text-sm font-semibold text-black transition-transform hover:scale-105"
           >
             Let's Talk

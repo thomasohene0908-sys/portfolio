@@ -32,27 +32,11 @@ function WordsPullUp({ text, className = "" }: WordsPullUpProps) {
   );
 }
 
-const navItems = ["Work", "About", "Skills", "Contact"];
-
 export function PrismaHero() {
   return (
     <section id="top" className="h-screen w-full">
       <div className="relative h-full w-full overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/20 via-black/30 to-black/70" />
-
-        <nav className="absolute left-1/2 top-6 z-20 -translate-x-1/2">
-          <div className="flex items-center gap-4 rounded-full border border-white/20 bg-black/40 px-6 py-2 backdrop-blur-md sm:gap-8">
-            {navItems.map((item) => (
-              <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
-                className="text-xs text-white/70 transition-colors hover:text-white sm:text-sm"
-              >
-                {item}
-              </a>
-            ))}
-          </div>
-        </nav>
 
         <div className="absolute bottom-0 left-0 right-0 z-10 px-4 pb-10 sm:px-6 md:px-10">
           <div className="grid grid-cols-12 items-end gap-4">
@@ -75,7 +59,7 @@ export function PrismaHero() {
               </motion.p>
 
               <motion.a
-                href="#projects"
+                href="#work"
                 initial={{ y: 20, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.7, ease: [0.16, 1, 0.3, 1] }}

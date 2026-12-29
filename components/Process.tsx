@@ -1,1 +1,0 @@
-﻿export function Process() { return <section className="relative z-10 bg-transparent text-white py-24 px-6 max-w-4xl mx-auto"><h2 className="text-3xl font-bold mb-6">Process</h2><p className="text-zinc-300">Discovery, Design, Development, Launch.</p></section>; }

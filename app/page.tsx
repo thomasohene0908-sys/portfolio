@@ -4,7 +4,6 @@ import { About } from "@/components/About";
 import { Skills } from "@/components/Skills";
 import { Work } from "@/components/Work";
 import { SkyksShowcase } from "@/components/SkyksShowcase";
-import { Projects } from "@/components/Projects";
 import { CaseStudy } from "@/components/CaseStudy";
 import { FAQ } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
@@ -20,7 +19,6 @@ export default function Page() {
       <Skills />
       <Work />
       <SkyksShowcase />
-      <Projects />
       <CaseStudy />
       <FAQ />
       <Contact />

@@ -2,7 +2,7 @@ export function SkyksShowcase() {
   return (
     <section id="skyks" className="relative z-10 bg-transparent text-white py-24 px-6 max-w-5xl mx-auto">
       <div className="mb-10">
-        <p className="text-xs uppercase tracking-widest text-emerald-400 mb-3">Selected Work</p>
+        <p className="text-xs uppercase tracking-widest text-emerald-400 mb-3">Online Store</p>
         <h2 className="text-3xl md:text-4xl font-semibold">Skyks Organics</h2>
         <p className="mt-4 max-w-2xl text-zinc-300">
           Online store for a Ghanaian brand selling raw honey and cold-pressed oils. Product catalog, cart, admin panel and WhatsApp checkout, built around how customers in Ghana actually order.
